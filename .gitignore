@@ -1,0 +1,56 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Data files (Large datasets)
+train.csv
+test.csv
+submit_sample.csv
+*.xlsx
+*.parquet
+*.zip
+*.gz
+*.7z
+
+# Reports & Docs (Optional to ignore, usually ignored if auto-generated)
+data_check_report.txt
+Creating
+Installing
+Training
+Upgrading
+
+# Models & Outputs
+outputs/
+outputs_gpu_full/
+outputs_v3/
+outputs_v4/
+catboost_info/
+*.joblib
+*.pkl
+*.cbm
+*.h5
+*.pb
+*.onnx
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*/.ipynb_checkpoints/*
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# Keep experiment log if desired (Comment out if you want to ignore)
+# !outputs/experiment_log.csv
+# !experiment_log.csv

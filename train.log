@@ -1,0 +1,361 @@
+C:\Users\hankairun\Desktop\Lab4AI\scripts\train_optimized.py:149: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  df[f"{c}__log1p"] = np.log1p(s).astype(np.float32)
+C:\Users\hankairun\Desktop\Lab4AI\scripts\train_optimized.py:149: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  df[f"{c}__log1p"] = np.log1p(s).astype(np.float32)
+C:\Users\hankairun\Desktop\Lab4AI\scripts\train_optimized.py:149: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  df[f"{c}__log1p"] = np.log1p(s).astype(np.float32)
+C:\Users\hankairun\Desktop\Lab4AI\scripts\train_optimized.py:149: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  df[f"{c}__log1p"] = np.log1p(s).astype(np.float32)
+C:\Users\hankairun\Desktop\Lab4AI\scripts\train_optimized.py:149: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  df[f"{c}__log1p"] = np.log1p(s).astype(np.float32)
+C:\Users\hankairun\Desktop\Lab4AI\scripts\train_optimized.py:149: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  df[f"{c}__log1p"] = np.log1p(s).astype(np.float32)
+C:\Users\hankairun\Desktop\Lab4AI\scripts\train_optimized.py:149: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  df[f"{c}__log1p"] = np.log1p(s).astype(np.float32)
+C:\Users\hankairun\Desktop\Lab4AI\scripts\train_optimized.py:149: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  df[f"{c}__log1p"] = np.log1p(s).astype(np.float32)
+C:\Users\hankairun\Desktop\Lab4AI\scripts\train_optimized.py:149: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  df[f"{c}__log1p"] = np.log1p(s).astype(np.float32)
+C:\Users\hankairun\Desktop\Lab4AI\scripts\train_optimized.py:149: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  df[f"{c}__log1p"] = np.log1p(s).astype(np.float32)
+C:\Users\hankairun\Desktop\Lab4AI\scripts\train_optimized.py:149: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  df[f"{c}__log1p"] = np.log1p(s).astype(np.float32)
+C:\Users\hankairun\Desktop\Lab4AI\scripts\train_optimized.py:149: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  df[f"{c}__log1p"] = np.log1p(s).astype(np.float32)
+C:\Users\hankairun\Desktop\Lab4AI\scripts\train_optimized.py:149: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  df[f"{c}__log1p"] = np.log1p(s).astype(np.float32)
+C:\Users\hankairun\Desktop\Lab4AI\scripts\train_optimized.py:149: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  df[f"{c}__log1p"] = np.log1p(s).astype(np.float32)
+C:\Users\hankairun\Desktop\Lab4AI\scripts\train_optimized.py:149: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  df[f"{c}__log1p"] = np.log1p(s).astype(np.float32)
+C:\Users\hankairun\Desktop\Lab4AI\scripts\train_optimized.py:149: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  df[f"{c}__log1p"] = np.log1p(s).astype(np.float32)
+C:\Users\hankairun\Desktop\Lab4AI\scripts\train_optimized.py:149: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  df[f"{c}__log1p"] = np.log1p(s).astype(np.float32)
+C:\Users\hankairun\Desktop\Lab4AI\scripts\train_optimized.py:149: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  df[f"{c}__log1p"] = np.log1p(s).astype(np.float32)
+C:\Users\hankairun\Desktop\Lab4AI\scripts\train_optimized.py:149: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  df[f"{c}__log1p"] = np.log1p(s).astype(np.float32)
+C:\Users\hankairun\Desktop\Lab4AI\scripts\train_optimized.py:149: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  df[f"{c}__log1p"] = np.log1p(s).astype(np.float32)
+C:\Users\hankairun\Desktop\Lab4AI\scripts\train_optimized.py:149: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  df[f"{c}__log1p"] = np.log1p(s).astype(np.float32)
+C:\Users\hankairun\Desktop\Lab4AI\scripts\train_optimized.py:149: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  df[f"{c}__log1p"] = np.log1p(s).astype(np.float32)
+C:\Users\hankairun\Desktop\Lab4AI\scripts\train_optimized.py:149: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  df[f"{c}__log1p"] = np.log1p(s).astype(np.float32)
+C:\Users\hankairun\Desktop\Lab4AI\scripts\train_optimized.py:149: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  df[f"{c}__log1p"] = np.log1p(s).astype(np.float32)
+C:\Users\hankairun\Desktop\Lab4AI\scripts\train_optimized.py:149: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  df[f"{c}__log1p"] = np.log1p(s).astype(np.float32)
+C:\Users\hankairun\Desktop\Lab4AI\scripts\train_optimized.py:149: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  df[f"{c}__log1p"] = np.log1p(s).astype(np.float32)
+C:\Users\hankairun\Desktop\Lab4AI\scripts\train_optimized.py:149: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  df[f"{c}__log1p"] = np.log1p(s).astype(np.float32)
+C:\Users\hankairun\Desktop\Lab4AI\scripts\train_optimized.py:149: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  df[f"{c}__log1p"] = np.log1p(s).astype(np.float32)
+C:\Users\hankairun\Desktop\Lab4AI\scripts\train_optimized.py:149: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  df[f"{c}__log1p"] = np.log1p(s).astype(np.float32)
+C:\Users\hankairun\Desktop\Lab4AI\scripts\train_optimized.py:149: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  df[f"{c}__log1p"] = np.log1p(s).astype(np.float32)
+C:\Users\hankairun\Desktop\Lab4AI\scripts\train_optimized.py:149: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  df[f"{c}__log1p"] = np.log1p(s).astype(np.float32)
+C:\Users\hankairun\Desktop\Lab4AI\scripts\train_optimized.py:149: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  df[f"{c}__log1p"] = np.log1p(s).astype(np.float32)
+C:\Users\hankairun\Desktop\Lab4AI\scripts\train_optimized.py:149: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  df[f"{c}__log1p"] = np.log1p(s).astype(np.float32)
+C:\Users\hankairun\Desktop\Lab4AI\scripts\train_optimized.py:149: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  df[f"{c}__log1p"] = np.log1p(s).astype(np.float32)
+C:\Users\hankairun\Desktop\Lab4AI\scripts\train_optimized.py:149: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  df[f"{c}__log1p"] = np.log1p(s).astype(np.float32)
+C:\Users\hankairun\Desktop\Lab4AI\scripts\train_optimized.py:149: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  df[f"{c}__log1p"] = np.log1p(s).astype(np.float32)
+C:\Users\hankairun\Desktop\Lab4AI\scripts\train_optimized.py:149: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  df[f"{c}__log1p"] = np.log1p(s).astype(np.float32)
+C:\Users\hankairun\Desktop\Lab4AI\scripts\train_optimized.py:149: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  df[f"{c}__log1p"] = np.log1p(s).astype(np.float32)
+C:\Users\hankairun\Desktop\Lab4AI\scripts\train_optimized.py:149: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  df[f"{c}__log1p"] = np.log1p(s).astype(np.float32)
+C:\Users\hankairun\Desktop\Lab4AI\scripts\train_optimized.py:149: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  df[f"{c}__log1p"] = np.log1p(s).astype(np.float32)
+C:\Users\hankairun\Desktop\Lab4AI\scripts\train_optimized.py:149: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  df[f"{c}__log1p"] = np.log1p(s).astype(np.float32)
+C:\Users\hankairun\Desktop\Lab4AI\scripts\train_optimized.py:149: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  df[f"{c}__log1p"] = np.log1p(s).astype(np.float32)
+C:\Users\hankairun\Desktop\Lab4AI\scripts\train_optimized.py:149: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  df[f"{c}__log1p"] = np.log1p(s).astype(np.float32)
+C:\Users\hankairun\Desktop\Lab4AI\scripts\train_optimized.py:149: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  df[f"{c}__log1p"] = np.log1p(s).astype(np.float32)
+C:\Users\hankairun\Desktop\Lab4AI\scripts\train_optimized.py:149: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  df[f"{c}__log1p"] = np.log1p(s).astype(np.float32)
+C:\Users\hankairun\Desktop\Lab4AI\scripts\train_optimized.py:149: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  df[f"{c}__log1p"] = np.log1p(s).astype(np.float32)
+C:\Users\hankairun\Desktop\Lab4AI\scripts\train_optimized.py:149: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  df[f"{c}__log1p"] = np.log1p(s).astype(np.float32)
+C:\Users\hankairun\Desktop\Lab4AI\scripts\train_optimized.py:149: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  df[f"{c}__log1p"] = np.log1p(s).astype(np.float32)
+C:\Users\hankairun\Desktop\Lab4AI\scripts\train_optimized.py:149: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  df[f"{c}__log1p"] = np.log1p(s).astype(np.float32)
+C:\Users\hankairun\Desktop\Lab4AI\scripts\train_optimized.py:149: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  df[f"{c}__log1p"] = np.log1p(s).astype(np.float32)
+C:\Users\hankairun\Desktop\Lab4AI\scripts\train_optimized.py:149: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  df[f"{c}__log1p"] = np.log1p(s).astype(np.float32)
+C:\Users\hankairun\Desktop\Lab4AI\scripts\train_optimized.py:149: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  df[f"{c}__log1p"] = np.log1p(s).astype(np.float32)
+C:\Users\hankairun\Desktop\Lab4AI\scripts\train_optimized.py:149: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  df[f"{c}__log1p"] = np.log1p(s).astype(np.float32)
+C:\Users\hankairun\Desktop\Lab4AI\scripts\train_optimized.py:149: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  df[f"{c}__log1p"] = np.log1p(s).astype(np.float32)
+C:\Users\hankairun\Desktop\Lab4AI\scripts\train_optimized.py:149: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  df[f"{c}__log1p"] = np.log1p(s).astype(np.float32)
+C:\Users\hankairun\Desktop\Lab4AI\scripts\train_optimized.py:149: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  df[f"{c}__log1p"] = np.log1p(s).astype(np.float32)
+C:\Users\hankairun\Desktop\Lab4AI\scripts\train_optimized.py:149: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  df[f"{c}__log1p"] = np.log1p(s).astype(np.float32)
+C:\Users\hankairun\Desktop\Lab4AI\scripts\train_optimized.py:149: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  df[f"{c}__log1p"] = np.log1p(s).astype(np.float32)
+C:\Users\hankairun\Desktop\Lab4AI\scripts\train_optimized.py:149: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  df[f"{c}__log1p"] = np.log1p(s).astype(np.float32)
+C:\Users\hankairun\Desktop\Lab4AI\scripts\train_optimized.py:149: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  df[f"{c}__log1p"] = np.log1p(s).astype(np.float32)
+C:\Users\hankairun\Desktop\Lab4AI\scripts\train_optimized.py:149: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  df[f"{c}__log1p"] = np.log1p(s).astype(np.float32)
+C:\Users\hankairun\Desktop\Lab4AI\scripts\train_optimized.py:149: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  df[f"{c}__log1p"] = np.log1p(s).astype(np.float32)
+C:\Users\hankairun\Desktop\Lab4AI\scripts\train_optimized.py:149: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  df[f"{c}__log1p"] = np.log1p(s).astype(np.float32)
+C:\Users\hankairun\Desktop\Lab4AI\scripts\train_optimized.py:149: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  df[f"{c}__log1p"] = np.log1p(s).astype(np.float32)
+C:\Users\hankairun\Desktop\Lab4AI\scripts\train_optimized.py:149: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  df[f"{c}__log1p"] = np.log1p(s).astype(np.float32)
+C:\Users\hankairun\Desktop\Lab4AI\scripts\train_optimized.py:149: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  df[f"{c}__log1p"] = np.log1p(s).astype(np.float32)
+C:\Users\hankairun\Desktop\Lab4AI\scripts\train_optimized.py:149: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  df[f"{c}__log1p"] = np.log1p(s).astype(np.float32)
+C:\Users\hankairun\Desktop\Lab4AI\scripts\train_optimized.py:149: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  df[f"{c}__log1p"] = np.log1p(s).astype(np.float32)
+C:\Users\hankairun\Desktop\Lab4AI\scripts\train_optimized.py:149: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  df[f"{c}__log1p"] = np.log1p(s).astype(np.float32)
+C:\Users\hankairun\Desktop\Lab4AI\scripts\train_optimized.py:149: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  df[f"{c}__log1p"] = np.log1p(s).astype(np.float32)
+C:\Users\hankairun\Desktop\Lab4AI\scripts\train_optimized.py:149: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  df[f"{c}__log1p"] = np.log1p(s).astype(np.float32)
+C:\Users\hankairun\Desktop\Lab4AI\scripts\train_optimized.py:149: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  df[f"{c}__log1p"] = np.log1p(s).astype(np.float32)
+C:\Users\hankairun\Desktop\Lab4AI\scripts\train_optimized.py:149: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  df[f"{c}__log1p"] = np.log1p(s).astype(np.float32)
+C:\Users\hankairun\Desktop\Lab4AI\scripts\train_optimized.py:149: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  df[f"{c}__log1p"] = np.log1p(s).astype(np.float32)
+C:\Users\hankairun\Desktop\Lab4AI\scripts\train_optimized.py:149: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  df[f"{c}__log1p"] = np.log1p(s).astype(np.float32)
+C:\Users\hankairun\Desktop\Lab4AI\scripts\train_optimized.py:149: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  df[f"{c}__log1p"] = np.log1p(s).astype(np.float32)
+C:\Users\hankairun\Desktop\Lab4AI\scripts\train_optimized.py:149: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  df[f"{c}__log1p"] = np.log1p(s).astype(np.float32)
+C:\Users\hankairun\Desktop\Lab4AI\scripts\train_optimized.py:149: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  df[f"{c}__log1p"] = np.log1p(s).astype(np.float32)
+C:\Users\hankairun\Desktop\Lab4AI\scripts\train_optimized.py:149: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  df[f"{c}__log1p"] = np.log1p(s).astype(np.float32)
+C:\Users\hankairun\Desktop\Lab4AI\scripts\train_optimized.py:149: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  df[f"{c}__log1p"] = np.log1p(s).astype(np.float32)
+C:\Users\hankairun\Desktop\Lab4AI\scripts\train_optimized.py:149: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  df[f"{c}__log1p"] = np.log1p(s).astype(np.float32)
+C:\Users\hankairun\Desktop\Lab4AI\scripts\train_optimized.py:149: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  df[f"{c}__log1p"] = np.log1p(s).astype(np.float32)
+C:\Users\hankairun\Desktop\Lab4AI\scripts\train_optimized.py:149: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  df[f"{c}__log1p"] = np.log1p(s).astype(np.float32)
+C:\Users\hankairun\Desktop\Lab4AI\scripts\train_optimized.py:149: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  df[f"{c}__log1p"] = np.log1p(s).astype(np.float32)
+C:\Users\hankairun\Desktop\Lab4AI\scripts\train_optimized.py:149: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  df[f"{c}__log1p"] = np.log1p(s).astype(np.float32)
+C:\Users\hankairun\Desktop\Lab4AI\scripts\train_optimized.py:149: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  df[f"{c}__log1p"] = np.log1p(s).astype(np.float32)
+C:\Users\hankairun\Desktop\Lab4AI\scripts\train_optimized.py:149: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  df[f"{c}__log1p"] = np.log1p(s).astype(np.float32)
+C:\Users\hankairun\Desktop\Lab4AI\scripts\train_optimized.py:149: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  df[f"{c}__log1p"] = np.log1p(s).astype(np.float32)
+C:\Users\hankairun\Desktop\Lab4AI\scripts\train_optimized.py:149: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  df[f"{c}__log1p"] = np.log1p(s).astype(np.float32)
+C:\Users\hankairun\Desktop\Lab4AI\scripts\train_optimized.py:149: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  df[f"{c}__log1p"] = np.log1p(s).astype(np.float32)
+C:\Users\hankairun\Desktop\Lab4AI\scripts\train_optimized.py:149: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  df[f"{c}__log1p"] = np.log1p(s).astype(np.float32)
+C:\Users\hankairun\Desktop\Lab4AI\scripts\train_optimized.py:149: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  df[f"{c}__log1p"] = np.log1p(s).astype(np.float32)
+C:\Users\hankairun\Desktop\Lab4AI\scripts\train_optimized.py:149: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  df[f"{c}__log1p"] = np.log1p(s).astype(np.float32)
+C:\Users\hankairun\Desktop\Lab4AI\scripts\train_optimized.py:149: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  df[f"{c}__log1p"] = np.log1p(s).astype(np.float32)
+C:\Users\hankairun\Desktop\Lab4AI\scripts\train_optimized.py:149: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  df[f"{c}__log1p"] = np.log1p(s).astype(np.float32)
+C:\Users\hankairun\Desktop\Lab4AI\scripts\train_optimized.py:149: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  df[f"{c}__log1p"] = np.log1p(s).astype(np.float32)
+C:\Users\hankairun\Desktop\Lab4AI\scripts\train_optimized.py:149: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  df[f"{c}__log1p"] = np.log1p(s).astype(np.float32)
+C:\Users\hankairun\Desktop\Lab4AI\scripts\train_optimized.py:149: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  df[f"{c}__log1p"] = np.log1p(s).astype(np.float32)
+C:\Users\hankairun\Desktop\Lab4AI\scripts\train_optimized.py:149: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  df[f"{c}__log1p"] = np.log1p(s).astype(np.float32)
+C:\Users\hankairun\Desktop\Lab4AI\scripts\train_optimized.py:149: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  df[f"{c}__log1p"] = np.log1p(s).astype(np.float32)
+C:\Users\hankairun\Desktop\Lab4AI\scripts\train_optimized.py:149: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  df[f"{c}__log1p"] = np.log1p(s).astype(np.float32)
+C:\Users\hankairun\Desktop\Lab4AI\scripts\train_optimized.py:149: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  df[f"{c}__log1p"] = np.log1p(s).astype(np.float32)
+C:\Users\hankairun\Desktop\Lab4AI\scripts\train_optimized.py:149: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  df[f"{c}__log1p"] = np.log1p(s).astype(np.float32)
+C:\Users\hankairun\Desktop\Lab4AI\scripts\train_optimized.py:149: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  df[f"{c}__log1p"] = np.log1p(s).astype(np.float32)
+C:\Users\hankairun\Desktop\Lab4AI\scripts\train_optimized.py:149: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  df[f"{c}__log1p"] = np.log1p(s).astype(np.float32)
+C:\Users\hankairun\Desktop\Lab4AI\scripts\train_optimized.py:149: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  df[f"{c}__log1p"] = np.log1p(s).astype(np.float32)
+C:\Users\hankairun\Desktop\Lab4AI\scripts\train_optimized.py:149: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  df[f"{c}__log1p"] = np.log1p(s).astype(np.float32)
+C:\Users\hankairun\Desktop\Lab4AI\scripts\train_optimized.py:149: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  df[f"{c}__log1p"] = np.log1p(s).astype(np.float32)
+C:\Users\hankairun\Desktop\Lab4AI\scripts\train_optimized.py:149: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  df[f"{c}__log1p"] = np.log1p(s).astype(np.float32)
+C:\Users\hankairun\Desktop\Lab4AI\scripts\train_optimized.py:149: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  df[f"{c}__log1p"] = np.log1p(s).astype(np.float32)
+C:\Users\hankairun\Desktop\Lab4AI\scripts\train_optimized.py:149: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  df[f"{c}__log1p"] = np.log1p(s).astype(np.float32)
+C:\Users\hankairun\Desktop\Lab4AI\scripts\train_optimized.py:149: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  df[f"{c}__log1p"] = np.log1p(s).astype(np.float32)
+C:\Users\hankairun\Desktop\Lab4AI\scripts\train_optimized.py:149: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  df[f"{c}__log1p"] = np.log1p(s).astype(np.float32)
+C:\Users\hankairun\Desktop\Lab4AI\scripts\train_optimized.py:149: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  df[f"{c}__log1p"] = np.log1p(s).astype(np.float32)
+C:\Users\hankairun\Desktop\Lab4AI\scripts\train_optimized.py:149: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  df[f"{c}__log1p"] = np.log1p(s).astype(np.float32)
+C:\Users\hankairun\Desktop\Lab4AI\scripts\train_optimized.py:149: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  df[f"{c}__log1p"] = np.log1p(s).astype(np.float32)
+C:\Users\hankairun\Desktop\Lab4AI\scripts\train_optimized.py:149: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  df[f"{c}__log1p"] = np.log1p(s).astype(np.float32)
+C:\Users\hankairun\Desktop\Lab4AI\scripts\train_optimized.py:149: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  df[f"{c}__log1p"] = np.log1p(s).astype(np.float32)
+C:\Users\hankairun\Desktop\Lab4AI\scripts\train_optimized.py:149: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  df[f"{c}__log1p"] = np.log1p(s).astype(np.float32)
+C:\Users\hankairun\Desktop\Lab4AI\scripts\train_optimized.py:149: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  df[f"{c}__log1p"] = np.log1p(s).astype(np.float32)
+C:\Users\hankairun\Desktop\Lab4AI\scripts\train_optimized.py:149: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  df[f"{c}__log1p"] = np.log1p(s).astype(np.float32)
+C:\Users\hankairun\Desktop\Lab4AI\scripts\train_optimized.py:149: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  df[f"{c}__log1p"] = np.log1p(s).astype(np.float32)
+C:\Users\hankairun\Desktop\Lab4AI\scripts\train_optimized.py:149: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  df[f"{c}__log1p"] = np.log1p(s).astype(np.float32)
+C:\Users\hankairun\Desktop\Lab4AI\scripts\train_optimized.py:149: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  df[f"{c}__log1p"] = np.log1p(s).astype(np.float32)
+C:\Users\hankairun\Desktop\Lab4AI\scripts\train_optimized.py:149: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  df[f"{c}__log1p"] = np.log1p(s).astype(np.float32)
+C:\Users\hankairun\Desktop\Lab4AI\scripts\train_optimized.py:149: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  df[f"{c}__log1p"] = np.log1p(s).astype(np.float32)
+C:\Users\hankairun\Desktop\Lab4AI\scripts\train_optimized.py:149: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  df[f"{c}__log1p"] = np.log1p(s).astype(np.float32)
+C:\Users\hankairun\Desktop\Lab4AI\scripts\train_optimized.py:149: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  df[f"{c}__log1p"] = np.log1p(s).astype(np.float32)
+C:\Users\hankairun\Desktop\Lab4AI\scripts\train_optimized.py:149: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  df[f"{c}__log1p"] = np.log1p(s).astype(np.float32)
+C:\Users\hankairun\Desktop\Lab4AI\scripts\train_optimized.py:149: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  df[f"{c}__log1p"] = np.log1p(s).astype(np.float32)
+C:\Users\hankairun\Desktop\Lab4AI\scripts\train_optimized.py:149: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  df[f"{c}__log1p"] = np.log1p(s).astype(np.float32)
+C:\Users\hankairun\Desktop\Lab4AI\scripts\train_optimized.py:149: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  df[f"{c}__log1p"] = np.log1p(s).astype(np.float32)
+C:\Users\hankairun\Desktop\Lab4AI\scripts\train_optimized.py:149: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  df[f"{c}__log1p"] = np.log1p(s).astype(np.float32)
+C:\Users\hankairun\Desktop\Lab4AI\scripts\train_optimized.py:149: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  df[f"{c}__log1p"] = np.log1p(s).astype(np.float32)
+C:\Users\hankairun\Desktop\Lab4AI\scripts\train_optimized.py:149: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  df[f"{c}__log1p"] = np.log1p(s).astype(np.float32)
+C:\Users\hankairun\Desktop\Lab4AI\scripts\train_optimized.py:149: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  df[f"{c}__log1p"] = np.log1p(s).astype(np.float32)
+C:\Users\hankairun\Desktop\Lab4AI\scripts\train_optimized.py:149: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  df[f"{c}__log1p"] = np.log1p(s).astype(np.float32)
+C:\Users\hankairun\Desktop\Lab4AI\scripts\train_optimized.py:149: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  df[f"{c}__log1p"] = np.log1p(s).astype(np.float32)
+C:\Users\hankairun\Desktop\Lab4AI\scripts\train_optimized.py:149: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  df[f"{c}__log1p"] = np.log1p(s).astype(np.float32)
+C:\Users\hankairun\Desktop\Lab4AI\scripts\train_optimized.py:149: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  df[f"{c}__log1p"] = np.log1p(s).astype(np.float32)
+C:\Users\hankairun\Desktop\Lab4AI\scripts\train_optimized.py:149: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  df[f"{c}__log1p"] = np.log1p(s).astype(np.float32)
+C:\Users\hankairun\Desktop\Lab4AI\scripts\train_optimized.py:149: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  df[f"{c}__log1p"] = np.log1p(s).astype(np.float32)
+C:\Users\hankairun\Desktop\Lab4AI\scripts\train_optimized.py:149: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  df[f"{c}__log1p"] = np.log1p(s).astype(np.float32)
+C:\Users\hankairun\Desktop\Lab4AI\scripts\train_optimized.py:149: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  df[f"{c}__log1p"] = np.log1p(s).astype(np.float32)
+C:\Users\hankairun\Desktop\Lab4AI\scripts\train_optimized.py:149: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  df[f"{c}__log1p"] = np.log1p(s).astype(np.float32)
+C:\Users\hankairun\Desktop\Lab4AI\scripts\train_optimized.py:149: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  df[f"{c}__log1p"] = np.log1p(s).astype(np.float32)
+C:\Users\hankairun\Desktop\Lab4AI\scripts\train_optimized.py:149: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  df[f"{c}__log1p"] = np.log1p(s).astype(np.float32)
+C:\Users\hankairun\Desktop\Lab4AI\scripts\train_optimized.py:149: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  df[f"{c}__log1p"] = np.log1p(s).astype(np.float32)
+C:\Users\hankairun\Desktop\Lab4AI\scripts\train_optimized.py:149: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  df[f"{c}__log1p"] = np.log1p(s).astype(np.float32)
+C:\Users\hankairun\Desktop\Lab4AI\scripts\train_optimized.py:149: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  df[f"{c}__log1p"] = np.log1p(s).astype(np.float32)
+C:\Users\hankairun\Desktop\Lab4AI\scripts\train_optimized.py:149: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  df[f"{c}__log1p"] = np.log1p(s).astype(np.float32)
+C:\Users\hankairun\Desktop\Lab4AI\scripts\train_optimized.py:149: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  df[f"{c}__log1p"] = np.log1p(s).astype(np.float32)
+C:\Users\hankairun\Desktop\Lab4AI\scripts\train_optimized.py:149: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  df[f"{c}__log1p"] = np.log1p(s).astype(np.float32)
+C:\Users\hankairun\Desktop\Lab4AI\scripts\train_optimized.py:149: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  df[f"{c}__log1p"] = np.log1p(s).astype(np.float32)
+C:\Users\hankairun\Desktop\Lab4AI\scripts\train_optimized.py:149: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  df[f"{c}__log1p"] = np.log1p(s).astype(np.float32)
+C:\Users\hankairun\Desktop\Lab4AI\scripts\train_optimized.py:149: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  df[f"{c}__log1p"] = np.log1p(s).astype(np.float32)
+C:\Users\hankairun\Desktop\Lab4AI\scripts\train_optimized.py:149: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  df[f"{c}__log1p"] = np.log1p(s).astype(np.float32)
+C:\Users\hankairun\Desktop\Lab4AI\scripts\train_optimized.py:149: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  df[f"{c}__log1p"] = np.log1p(s).astype(np.float32)
+C:\Users\hankairun\Desktop\Lab4AI\scripts\train_optimized.py:149: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  df[f"{c}__log1p"] = np.log1p(s).astype(np.float32)
+C:\Users\hankairun\Desktop\Lab4AI\scripts\train_optimized.py:149: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  df[f"{c}__log1p"] = np.log1p(s).astype(np.float32)
+C:\Users\hankairun\Desktop\Lab4AI\scripts\train_optimized.py:149: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  df[f"{c}__log1p"] = np.log1p(s).astype(np.float32)
+C:\Users\hankairun\Desktop\Lab4AI\scripts\train_optimized.py:149: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  df[f"{c}__log1p"] = np.log1p(s).astype(np.float32)
+C:\Users\hankairun\Desktop\Lab4AI\scripts\train_optimized.py:149: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  df[f"{c}__log1p"] = np.log1p(s).astype(np.float32)
+C:\Users\hankairun\Desktop\Lab4AI\scripts\train_optimized.py:149: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  df[f"{c}__log1p"] = np.log1p(s).astype(np.float32)
+C:\Users\hankairun\Desktop\Lab4AI\scripts\train_optimized.py:149: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  df[f"{c}__log1p"] = np.log1p(s).astype(np.float32)
+C:\Users\hankairun\Desktop\Lab4AI\scripts\train_optimized.py:149: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  df[f"{c}__log1p"] = np.log1p(s).astype(np.float32)
+C:\Users\hankairun\Desktop\Lab4AI\scripts\train_optimized.py:149: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  df[f"{c}__log1p"] = np.log1p(s).astype(np.float32)
+C:\Users\hankairun\Desktop\Lab4AI\scripts\train_optimized.py:149: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  df[f"{c}__log1p"] = np.log1p(s).astype(np.float32)
+C:\Users\hankairun\Desktop\Lab4AI\scripts\train_optimized.py:149: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  df[f"{c}__log1p"] = np.log1p(s).astype(np.float32)
+C:\Users\hankairun\Desktop\Lab4AI\scripts\train_optimized.py:149: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  df[f"{c}__log1p"] = np.log1p(s).astype(np.float32)
+C:\Users\hankairun\Desktop\Lab4AI\scripts\train_optimized.py:149: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  df[f"{c}__log1p"] = np.log1p(s).astype(np.float32)
+C:\Users\hankairun\Desktop\Lab4AI\scripts\train_optimized.py:149: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  df[f"{c}__log1p"] = np.log1p(s).astype(np.float32)
+C:\Users\hankairun\Desktop\Lab4AI\scripts\train_optimized.py:149: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  df[f"{c}__log1p"] = np.log1p(s).astype(np.float32)
+C:\Users\hankairun\Desktop\Lab4AI\scripts\train_optimized.py:149: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  df[f"{c}__log1p"] = np.log1p(s).astype(np.float32)
+C:\Users\hankairun\Desktop\Lab4AI\scripts\train_optimized.py:149: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  df[f"{c}__log1p"] = np.log1p(s).astype(np.float32)
+C:\Users\hankairun\Desktop\Lab4AI\scripts\train_optimized.py:149: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  df[f"{c}__log1p"] = np.log1p(s).astype(np.float32)
+C:\Users\hankairun\Desktop\Lab4AI\scripts\train_optimized.py:149: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  df[f"{c}__log1p"] = np.log1p(s).astype(np.float32)
+C:\Users\hankairun\Desktop\Lab4AI\scripts\train_optimized.py:149: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  df[f"{c}__log1p"] = np.log1p(s).astype(np.float32)
+C:\Users\hankairun\Desktop\Lab4AI\scripts\train_optimized.py:149: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  df[f"{c}__log1p"] = np.log1p(s).astype(np.float32)
+C:\Users\hankairun\Desktop\Lab4AI\scripts\train_optimized.py:149: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  df[f"{c}__log1p"] = np.log1p(s).astype(np.float32)
+[I 2026-04-21 17:52:13,243] A new study created in memory with name: no-name-93045eb9-ca96-4f0f-9e45-75e4e600c645
